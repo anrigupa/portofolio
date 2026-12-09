@@ -21,9 +21,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description:
         'Pengelolaan dokumen akademik, administrasi kurikulum, pengolahan data spreadsheet tingkat lanjut, dan presentasi interaktif.',
       tools: ['Microsoft Office', 'Libre Office'],
-      color: 'from-cyan-400 to-blue-500',
-      glowColor: 'rgba(34, 211, 238, 0.45)',
-      badgeBg: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30'
+      color: 'bg-[#587B54]',
+      glowColor: 'none',
+      badgeBg: 'bg-[#F2EFE9] text-[#2C2621] border border-[#E5DFD5] hover:bg-[#DCE6D8]'
     },
     {
       id: 'design',
@@ -33,9 +33,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description:
         'Perancangan identitas visual, manipulasi foto digital, ilustrasi vektor, serta pembuatan materi publikasi dan media edukasi.',
       tools: ['Adobe Photoshop', 'CorelDraw', 'GIMP'],
-      color: 'from-purple-400 to-indigo-500',
-      glowColor: 'rgba(192, 132, 252, 0.45)',
-      badgeBg: 'bg-purple-500/15 text-purple-300 border-purple-500/30'
+      color: 'bg-[#A66A46]',
+      glowColor: 'none',
+      badgeBg: 'bg-[#F2EFE9] text-[#2C2621] border border-[#E5DFD5] hover:bg-[#DCE6D8]'
     },
     {
       id: 'webdev',
@@ -45,9 +45,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description:
         'Pengembangan aplikasi web modern yang responsif, pengelolaan basis data relasional, serta integrasi AI Agent untuk otomasi cerdas.',
       tools: ['HTML', 'CSS', 'JavaScript', 'Next.js', 'SQL', 'AI Agent'],
-      color: 'from-emerald-400 to-teal-500',
-      glowColor: 'rgba(52, 211, 153, 0.45)',
-      badgeBg: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+      color: 'bg-[#587B54]',
+      glowColor: 'none',
+      badgeBg: 'bg-[#F2EFE9] text-[#2C2621] border border-[#E5DFD5] hover:bg-[#DCE6D8]'
     }
   ],
   experiences: [

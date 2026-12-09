@@ -10,7 +10,7 @@ interface ThreeBackgroundProps {
 
 export function ThreeBackground({
   speedMultiplier = 1,
-  wireframeOpacity = 0.34
+  wireframeOpacity = 0.3
 }: ThreeBackgroundProps) {
   const mountRef = useRef<HTMLDivElement>(null);
   const speedRef = useRef(speedMultiplier);
@@ -45,32 +45,32 @@ export function ThreeBackground({
     const mainGroup = new THREE.Group();
     scene.add(mainGroup);
 
-    // 1. Icosahedron Wireframe Utama
+    // 1. Icosahedron Wireframe Utama (Warm Sand #D8D1C5 - Sangat samar di atas latar #FAF8F5)
     const icoGeo = new THREE.IcosahedronGeometry(2.3, 1);
     const icoMat = new THREE.MeshBasicMaterial({
-      color: 0x22d3ee,
+      color: 0xd8d1c5,
       wireframe: true,
       transparent: true,
-      opacity: wireframeOpacity
+      opacity: Math.min(Math.max(wireframeOpacity, 0.25), 0.35)
     });
     const icosahedron = new THREE.Mesh(icoGeo, icoMat);
     mainGroup.add(icosahedron);
 
-    // 2. Inner Core Octahedron
+    // 2. Inner Core Octahedron (Warm Sand #D8D1C5)
     const coreGeo = new THREE.OctahedronGeometry(1.15, 0);
     const coreMat = new THREE.MeshBasicMaterial({
-      color: 0x818cf8,
+      color: 0xd8d1c5,
       wireframe: true,
       transparent: true,
-      opacity: 0.25
+      opacity: 0.26
     });
     const innerCore = new THREE.Mesh(coreGeo, coreMat);
     mainGroup.add(innerCore);
 
-    // 3. Cincin Orbital Torus
-    const ringGeo = new THREE.TorusGeometry(3.6, 0.018, 16, 100);
+    // 3. Cincin Orbital Torus (Warm Sand #D8D1C5)
+    const ringGeo = new THREE.TorusGeometry(3.6, 0.02, 16, 100);
     const ringMat = new THREE.MeshBasicMaterial({
-      color: 0x34d399,
+      color: 0xd8d1c5,
       transparent: true,
       opacity: 0.3
     });
@@ -79,7 +79,7 @@ export function ThreeBackground({
     torusRing.rotation.y = Math.PI / 6;
     mainGroup.add(torusRing);
 
-    // 4. Partikel Bintang
+    // 4. Partikel Bintang Halus (Warm Sand #D8D1C5)
     const particleCount = 240;
     const positions = new Float32Array(particleCount * 3);
     for (let i = 0; i < particleCount * 3; i++) {
@@ -88,10 +88,10 @@ export function ThreeBackground({
     const particleGeo = new THREE.BufferGeometry();
     particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
     const particleMat = new THREE.PointsMaterial({
-      color: 0x67e8f9,
+      color: 0xd8d1c5,
       size: 0.045,
       transparent: true,
-      opacity: 0.55
+      opacity: 0.28
     });
     const particles = new THREE.Points(particleGeo, particleMat);
     scene.add(particles);

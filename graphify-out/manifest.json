@@ -1,0 +1,116 @@
+{
+  "next.config.mjs": {
+    "mtime": 1792645252.3690274,
+    "seen": 1793156525.6892738,
+    "ast_hash": "50653a83e7c21f3d705287e1675bc080",
+    "semantic_hash": "50653a83e7c21f3d705287e1675bc080"
+  },
+  "package.json": {
+    "mtime": 1792646151.6236143,
+    "seen": 1793156525.6892827,
+    "ast_hash": "b0d19468bccdf4c9d6a3090709e2e32c",
+    "semantic_hash": "b0d19468bccdf4c9d6a3090709e2e32c"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1792646338.3658268,
+    "seen": 1793156525.6892865,
+    "ast_hash": "bb0ddd8f5941df58b856572fce8c3083",
+    "semantic_hash": "bb0ddd8f5941df58b856572fce8c3083"
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1792652942.7452996,
+    "seen": 1793156525.6892889,
+    "ast_hash": "90218f3d1b95e6949f8f5002b0aeffed",
+    "semantic_hash": "90218f3d1b95e6949f8f5002b0aeffed"
+  },
+  "src/app/page.tsx": {
+    "mtime": 1792656987.4534347,
+    "seen": 1793156525.6892912,
+    "ast_hash": "2150a6579c64db8d39a04ad7195b7619",
+    "semantic_hash": "2150a6579c64db8d39a04ad7195b7619"
+  },
+  "src/components/AboutSkillsSection.tsx": {
+    "mtime": 1792645254.4845378,
+    "seen": 1793156525.6892931,
+    "ast_hash": "d0224fb5ddc2125b2e7f76f7794bd6e8",
+    "semantic_hash": "d0224fb5ddc2125b2e7f76f7794bd6e8"
+  },
+  "src/components/ContactSection.tsx": {
+    "mtime": 1792656987.6384244,
+    "seen": 1793156525.6892953,
+    "ast_hash": "780267ce38d8a16d8c4ae19050ee4be4",
+    "semantic_hash": "780267ce38d8a16d8c4ae19050ee4be4"
+  },
+  "src/components/HeroSection.tsx": {
+    "mtime": 1792656702.4982123,
+    "seen": 1793156525.6892972,
+    "ast_hash": "7afe407936b71f1bf89a3547d7e37c5e",
+    "semantic_hash": "7afe407936b71f1bf89a3547d7e37c5e"
+  },
+  "src/components/Navbar.tsx": {
+    "mtime": 1792649502.0255432,
+    "seen": 1793156525.689299,
+    "ast_hash": "110b687a1491e6826e9eac133c4d70c4",
+    "semantic_hash": "110b687a1491e6826e9eac133c4d70c4"
+  },
+  "src/components/ProfileAvatar.tsx": {
+    "mtime": 1792645254.7026486,
+    "seen": 1793156525.689301,
+    "ast_hash": "e5c74c054aed3172622ec3e14bc6c4e9",
+    "semantic_hash": "e5c74c054aed3172622ec3e14bc6c4e9"
+  },
+  "src/components/ThreeBackground.tsx": {
+    "mtime": 1792645254.745888,
+    "seen": 1793156525.6893027,
+    "ast_hash": "43ebaf33b2cc507ceea61d1469377291",
+    "semantic_hash": "43ebaf33b2cc507ceea61d1469377291"
+  },
+  "src/components/TimelineSection.tsx": {
+    "mtime": 1792645254.7974305,
+    "seen": 1793156525.6893048,
+    "ast_hash": "b32421446e775014a69ffe10f759654f",
+    "semantic_hash": "b32421446e775014a69ffe10f759654f"
+  },
+  "src/components/icons/BrandIcons.tsx": {
+    "mtime": 1792645254.8267117,
+    "seen": 1793156525.6893067,
+    "ast_hash": "f04912808e0029bce927b28fdaaf28e2",
+    "semantic_hash": "f04912808e0029bce927b28fdaaf28e2"
+  },
+  "src/data/portfolioData.ts": {
+    "mtime": 1792651879.704294,
+    "seen": 1793156525.6893084,
+    "ast_hash": "d032b199abf9573f6d340d581777f257",
+    "semantic_hash": "d032b199abf9573f6d340d581777f257"
+  },
+  "src/types/portfolio.ts": {
+    "mtime": 1792645254.9227514,
+    "seen": 1793156525.6893103,
+    "ast_hash": "36fa067ffc4227d9b05625c83e9e98f1",
+    "semantic_hash": "36fa067ffc4227d9b05625c83e9e98f1"
+  },
+  "tailwind.config.js": {
+    "mtime": 1792646340.8589709,
+    "seen": 1793156525.6893122,
+    "ast_hash": "88100d72d1d938f6d605b5cb3843409a",
+    "semantic_hash": "88100d72d1d938f6d605b5cb3843409a"
+  },
+  "tsconfig.json": {
+    "mtime": 1792645385.0044186,
+    "seen": 1793156525.6893141,
+    "ast_hash": "fb6ad6aeddca04cd7bd826fff72c617a",
+    "semantic_hash": "fb6ad6aeddca04cd7bd826fff72c617a"
+  },
+  "public/logo.webp": {
+    "mtime": 1792648863.9558153,
+    "seen": 1793156525.6893158,
+    "ast_hash": "0306b0afa56985e7213f964a7d7af0c2",
+    "semantic_hash": "0306b0afa56985e7213f964a7d7af0c2"
+  },
+  "public/profile.webp": {
+    "mtime": 1792636600.064638,
+    "seen": 1793156525.6893177,
+    "ast_hash": "18b7609615bf4b4b5c3d56df64e2e18b",
+    "semantic_hash": "18b7609615bf4b4b5c3d56df64e2e18b"
+  }
+}

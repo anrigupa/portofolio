@@ -15,18 +15,18 @@ export function TimelineSection({ experiences, educations }: TimelineSectionProp
   return (
     <section id="timeline" className="scroll-mt-24 space-y-8">
       {/* Filter Header */}
-      <div className="bg-slate-950/75 backdrop-blur-xl border border-white/15 rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+      <div className="bg-[#FFFFFF] border border-[#E5DFD5] rounded-3xl p-6 sm:p-8 shadow-[0_4px_20px_rgba(44,38,33,0.05)] flex flex-col sm:flex-row sm:items-center justify-between gap-6">
         <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-indigo-400">
+          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#A66A46]">
             <Award className="w-4 h-4" />
             <span>02 • Rekam Jejak Karir &amp; Akademik</span>
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2C2621] tracking-tight">
             Pengalaman Kerja &amp; Riwayat Pendidikan
           </h2>
         </div>
 
-        <div className="inline-flex bg-slate-900/90 border border-white/15 rounded-2xl p-1.5 self-start sm:self-auto">
+        <div className="inline-flex bg-[#F2EFE9] border border-[#E5DFD5] rounded-2xl p-1.5 self-start sm:self-auto">
           {[
             { key: 'all' as const, label: 'Semua' },
             { key: 'experience' as const, label: 'Pengalaman' },
@@ -38,8 +38,8 @@ export function TimelineSection({ experiences, educations }: TimelineSectionProp
               onClick={() => setTimelineFilter(tab.key)}
               className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
                 timelineFilter === tab.key
-                  ? 'bg-gradient-to-r from-cyan-500 to-indigo-600 text-white shadow-md'
-                  : 'text-slate-300 hover:text-white'
+                  ? 'bg-[#587B54] text-[#FFFFFF]'
+                  : 'text-[#665E57] hover:text-[#2C2621] hover:bg-[#FFFFFF]/70'
               }`}
             >
               {tab.label}
@@ -55,49 +55,37 @@ export function TimelineSection({ experiences, educations }: TimelineSectionProp
       >
         {/* Kolom Pengalaman Kerja */}
         {(timelineFilter === 'all' || timelineFilter === 'experience') && (
-          <div className="rounded-3xl bg-slate-950/80 backdrop-blur-2xl border border-white/15 p-6 sm:p-8 shadow-2xl">
-            <div className="flex items-center gap-3 pb-6 mb-6 border-b border-white/10">
-              <div className="w-11 h-11 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center">
-                <Briefcase className="w-5 h-5 text-cyan-400" />
+          <div className="rounded-3xl bg-[#FFFFFF] border border-[#E5DFD5] p-6 sm:p-8 shadow-[0_4px_20px_rgba(44,38,33,0.05)]">
+            <div className="flex items-center gap-3 pb-6 mb-6 border-b border-[#E5DFD5]">
+              <div className="w-11 h-11 rounded-2xl bg-[#DCE6D8] flex items-center justify-center">
+                <Briefcase className="w-5 h-5 text-[#587B54]" />
               </div>
               <div>
-                <h3 className="text-xl font-extrabold text-white">Pengalaman Kerja</h3>
-                <p className="text-xs text-slate-300">
+                <h3 className="text-xl font-extrabold text-[#2C2621]">Pengalaman Kerja</h3>
+                <p className="text-xs text-[#665E57] font-medium">
                   Dedikasi profesional di bidang edukasi, web, dan desain
                 </p>
               </div>
             </div>
 
-            <div className="relative pl-6 sm:pl-8 border-l-2 border-cyan-500/35 space-y-8">
+            <div className="relative pl-6 sm:pl-8 border-l-2 border-[#DDD6CA] space-y-8">
               {experiences.map((exp) => (
                 <div key={exp.id} className="relative group">
-                  <div
-                    className={`absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full border-2 ${
-                      exp.current
-                        ? 'bg-cyan-400 border-white shadow-[0_0_14px_rgba(34,211,238,0.9)]'
-                        : 'bg-slate-900 border-cyan-400 group-hover:bg-cyan-400'
-                    } transition`}
-                  />
+                  <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-[#587B54] border-[3px] border-[#FFFFFF]" />
 
-                  <div className="rounded-2xl bg-slate-900/90 border border-white/10 group-hover:border-cyan-500/40 p-5 transition shadow-md space-y-2">
+                  <div className="rounded-2xl bg-[#FAF8F5] border border-[#E5DFD5] group-hover:border-[#587B54]/50 p-5 transition space-y-2">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span
-                        className={`px-3 py-1 rounded-full text-xs font-bold ${
-                          exp.current
-                            ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'
-                            : 'bg-white/10 text-cyan-300 border border-white/10'
-                        }`}
-                      >
+                      <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#DCE6D8] text-[#3F5B3C]">
                         {exp.period}
                       </span>
-                      <span className="text-xs font-semibold text-slate-300">
+                      <span className="text-xs font-semibold text-[#665E57]">
                         {exp.organization}
                       </span>
                     </div>
 
-                    <h4 className="text-base sm:text-lg font-bold text-white">{exp.role}</h4>
+                    <h4 className="text-base sm:text-lg font-extrabold text-[#2C2621]">{exp.role}</h4>
 
-                    <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#665E57] leading-relaxed font-normal">
                       {exp.highlight}
                     </p>
                   </div>
@@ -109,43 +97,37 @@ export function TimelineSection({ experiences, educations }: TimelineSectionProp
 
         {/* Kolom Riwayat Pendidikan */}
         {(timelineFilter === 'all' || timelineFilter === 'education') && (
-          <div className="rounded-3xl bg-slate-950/80 backdrop-blur-2xl border border-white/15 p-6 sm:p-8 shadow-2xl">
-            <div className="flex items-center gap-3 pb-6 mb-6 border-b border-white/10">
-              <div className="w-11 h-11 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center">
-                <GraduationCap className="w-5 h-5 text-indigo-400" />
+          <div className="rounded-3xl bg-[#FFFFFF] border border-[#E5DFD5] p-6 sm:p-8 shadow-[0_4px_20px_rgba(44,38,33,0.05)]">
+            <div className="flex items-center gap-3 pb-6 mb-6 border-b border-[#E5DFD5]">
+              <div className="w-11 h-11 rounded-2xl bg-[#F3E5DC] flex items-center justify-center">
+                <GraduationCap className="w-5 h-5 text-[#A66A46]" />
               </div>
               <div>
-                <h3 className="text-xl font-extrabold text-white">Riwayat Pendidikan</h3>
-                <p className="text-xs text-slate-300">
+                <h3 className="text-xl font-extrabold text-[#2C2621]">Riwayat Pendidikan</h3>
+                <p className="text-xs text-[#665E57] font-medium">
                   Kualifikasi akademik &amp; sertifikasi pendidik profesional
                 </p>
               </div>
             </div>
 
-            <div className="relative pl-6 sm:pl-8 border-l-2 border-indigo-500/35 space-y-6">
-              {educations.map((edu, index) => (
+            <div className="relative pl-6 sm:pl-8 border-l-2 border-[#DDD6CA] space-y-6">
+              {educations.map((edu) => (
                 <div key={edu.id} className="relative group">
-                  <div
-                    className={`absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full border-2 ${
-                      index === 0
-                        ? 'bg-indigo-400 border-white shadow-[0_0_14px_rgba(129,140,248,0.9)]'
-                        : 'bg-slate-900 border-indigo-400 group-hover:bg-indigo-400'
-                    } transition`}
-                  />
+                  <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-[#A66A46] border-[3px] border-[#FFFFFF]" />
 
-                  <div className="rounded-2xl bg-slate-900/90 border border-white/10 group-hover:border-indigo-500/40 p-4 sm:p-5 transition shadow-md space-y-1.5">
+                  <div className="rounded-2xl bg-[#FAF8F5] border border-[#E5DFD5] group-hover:border-[#A66A46]/50 p-4 sm:p-5 transition space-y-1.5">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="px-3 py-0.5 rounded-full text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
+                      <span className="px-3 py-0.5 rounded-full text-xs font-bold bg-[#F3E5DC] text-[#8C5636]">
                         {edu.year}
                       </span>
-                      <span className="text-[11px] font-medium text-slate-300">
+                      <span className="text-[11px] font-semibold text-[#665E57]">
                         {edu.badge}
                       </span>
                     </div>
 
-                    <h4 className="text-base sm:text-lg font-bold text-white">{edu.degree}</h4>
+                    <h4 className="text-base sm:text-lg font-extrabold text-[#2C2621]">{edu.degree}</h4>
 
-                    <p className="text-xs sm:text-sm text-cyan-300/90 font-medium">
+                    <p className="text-xs sm:text-sm text-[#A66A46] font-bold">
                       {edu.institution}
                     </p>
                   </div>
@@ -158,4 +140,3 @@ export function TimelineSection({ experiences, educations }: TimelineSectionProp
     </section>
   );
 }
-
